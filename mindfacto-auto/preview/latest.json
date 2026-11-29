@@ -1,68 +1,59 @@
 {
- "title": "आलू को काला होने से कैसे रोकें",
+ "title": "कटे हुए प्याज को हफ्तों तक फ्रेश रखने का गज़ब का हैक!",
  "voice_engine": "edge-tts (hi-IN-MadhurNeural)",
  "footage": "Pixabay",
  "scenes": [
   {
    "i": 0,
-   "dur": 2.13,
-   "narration": "आलू काटते ही काले क्यों पड़ जाते हैं?",
-   "caption_en": "Why do cut potatoes turn black?",
-   "query": "cutting potato",
+   "dur": 2.02,
+   "narration": "कटे हुए प्याज को फ्रेश कैसे रखें?",
+   "caption_en": "How to keep cut onions fresh?",
+   "query": "cutting onion",
    "alt": null,
    "alt2": null
   },
   {
    "i": 1,
-   "dur": 3.86,
-   "narration": "जब आप आलू काटते हैं, तो हवा से मिलकर वे ऑक्सीडाइज होते हैं।",
-   "caption_en": "When you cut potatoes, they oxidize with air.",
-   "query": "bowl",
+   "dur": 2.79,
+   "narration": "अरे नहीं, कटी हुई प्याज तुरंत खराब हो जाती है?",
+   "caption_en": "Oh no, do cut onions spoil instantly?",
+   "query": "kitchen knife",
    "alt": null,
    "alt2": null
   },
   {
    "i": 2,
-   "dur": 2.11,
-   "narration": "इससे उनका रंग भूरा होने लगता है।",
-   "caption_en": "This causes their color to turn brown.",
-   "query": "pouring water",
+   "dur": 4.77,
+   "narration": "टेंशन मत लो! बस एयरटाइट कंटेनर के अंदर एक पेपर टॉवल रखो।",
+   "caption_en": "Don't worry! Just put a paper towel inside an airtight container.",
+   "query": "paper towel",
    "alt": null,
    "alt2": null
   },
   {
    "i": 3,
-   "dur": 2.98,
-   "narration": "लेकिन फिक्र मत करो, मेरे पास एक मस्त ट्रिक है!",
-   "caption_en": "But don't worry, I have an awesome trick!",
-   "query": "kitchen counter",
+   "dur": 2.77,
+   "narration": "ये मैजिक पेपर टॉवल सारी नमी को सोख लेगा!",
+   "caption_en": "This magic paper towel will absorb all the moisture!",
+   "query": "plastic container",
    "alt": null,
    "alt2": null
   },
   {
    "i": 4,
-   "dur": 3.2,
-   "narration": "बस कटे हुए आलू को ताजे पानी में पूरी तरह डुबो दें!",
-   "caption_en": "Just submerge the cut potatoes completely in fresh water!",
-   "query": "fresh water",
+   "dur": 3.09,
+   "narration": "इससे प्याज हफ्तों तक बिल्कुल फ्रेश और क्रिस्पी रहेगी।",
+   "caption_en": "This keeps onions completely fresh and crispy for weeks.",
+   "query": "onion slices",
    "alt": null,
    "alt2": null
   },
   {
    "i": 5,
-   "dur": 3.31,
-   "narration": "पानी ऑक्सीजन को आलू की सतह तक पहुँचने से रोकता है।",
-   "caption_en": "Water stops oxygen from reaching the potato surface.",
-   "query": "kitchen sink",
-   "alt": null,
-   "alt2": null
-  },
-  {
-   "i": 6,
-   "dur": 7.73,
-   "narration": "Did you know this? Comment YES or NO! Subscribe to MindFacto, tomorrow: a trick to stop milk from boiling over!",
-   "caption_en": "Did you know this? Comment YES or NO! Subscribe to MindFacto for daily hacks!",
-   "query": "clean kitchen",
+   "dur": 9.7,
+   "narration": "क्या यह हैक पता था? हाँ या ना में कमेंट करो! MindFacto हर दिन एक नया लाइफ हैक लाता है, कल का हैक: दूध को उबलने से रोकने की ट्रिक!",
+   "caption_en": "Did you know this? Comment YES or NO! Subscribe to MindFacto, tomorrow: a trick to stop milk from boiling over!",
+   "query": "fresh vegetables",
    "alt": null,
    "alt2": null
   }
