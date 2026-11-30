@@ -1,59 +1,68 @@
 {
- "title": "कटे हुए प्याज को हफ्तों तक फ्रेश रखने का गज़ब का हैक!",
+ "title": "बर्तन धोने का आसान लाइफ हैक",
  "voice_engine": "edge-tts (hi-IN-MadhurNeural)",
  "footage": "Pixabay",
  "scenes": [
   {
    "i": 0,
-   "dur": 2.02,
-   "narration": "कटे हुए प्याज को फ्रेश कैसे रखें?",
-   "caption_en": "How to keep cut onions fresh?",
-   "query": "cutting onion",
+   "dur": 2.06,
+   "narration": "बर्तन धोते हुए हाथ थक जाते हैं?",
+   "caption_en": "Tired of washing dishes?",
+   "query": "dirty plate",
    "alt": null,
    "alt2": null
   },
   {
    "i": 1,
-   "dur": 2.79,
-   "narration": "अरे नहीं, कटी हुई प्याज तुरंत खराब हो जाती है?",
-   "caption_en": "Oh no, do cut onions spoil instantly?",
-   "query": "kitchen knife",
+   "dur": 3.03,
+   "narration": "जिद्दी दागों से परेशान होने की अब कोई ज़रूरत नहीं!",
+   "caption_en": "No need to stress over stubborn food stains!",
+   "query": "dish soap",
    "alt": null,
    "alt2": null
   },
   {
    "i": 2,
-   "dur": 4.77,
-   "narration": "टेंशन मत लो! बस एयरटाइट कंटेनर के अंदर एक पेपर टॉवल रखो।",
-   "caption_en": "Don't worry! Just put a paper towel inside an airtight container.",
-   "query": "paper towel",
+   "dur": 2.41,
+   "narration": "गुनगुने पानी में थोड़ा सा डिश सोप मिलाओ।",
+   "caption_en": "Mix a little dish soap in warm water.",
+   "query": "pouring water",
    "alt": null,
    "alt2": null
   },
   {
    "i": 3,
-   "dur": 2.77,
-   "narration": "ये मैजिक पेपर टॉवल सारी नमी को सोख लेगा!",
-   "caption_en": "This magic paper towel will absorb all the moisture!",
-   "query": "plastic container",
+   "dur": 2.87,
+   "narration": "अब गंदे बर्तन को दस मिनट के लिए उसमें भिगो दो!",
+   "caption_en": "Now soak the dirty dish in it for ten minutes!",
+   "query": "kitchen sink",
    "alt": null,
    "alt2": null
   },
   {
    "i": 4,
-   "dur": 3.09,
-   "narration": "इससे प्याज हफ्तों तक बिल्कुल फ्रेश और क्रिस्पी रहेगी।",
-   "caption_en": "This keeps onions completely fresh and crispy for weeks.",
-   "query": "onion slices",
+   "dur": 3.48,
+   "narration": "इससे चिपका हुआ खाना आसानी से फूलकर बाहर आ जाता है।",
+   "caption_en": "This loosens stuck-on food easily for quick removal.",
+   "query": "sponge washing",
    "alt": null,
    "alt2": null
   },
   {
    "i": 5,
-   "dur": 9.7,
-   "narration": "क्या यह हैक पता था? हाँ या ना में कमेंट करो! MindFacto हर दिन एक नया लाइफ हैक लाता है, कल का हैक: दूध को उबलने से रोकने की ट्रिक!",
-   "caption_en": "Did you know this? Comment YES or NO! Subscribe to MindFacto, tomorrow: a trick to stop milk from boiling over!",
-   "query": "fresh vegetables",
+   "dur": 2.36,
+   "narration": "बिना किसी मेहनत के बर्तन चमक उठेंगे!",
+   "caption_en": "Your dishes will shine without any hard scrubbing!",
+   "query": "rinsing dishes",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 6,
+   "dur": 9.13,
+   "narration": "क्या यह पहले पता था? हाँ या ना कमेंट करो! MindFacto हर दिन एक नया हैक लाता है, कल का हैक: दूध उबलने से रोकने की ट्रिक!",
+   "caption_en": "Did you know this? Comment Yes or No! Subscribe for daily hacks!",
+   "query": "smiling woman",
    "alt": null,
    "alt2": null
   }
