@@ -302,18 +302,22 @@ Return ONLY JSON: {{"scenes": [{{"narration": "...", "caption_en": "same meaning
     return data
 
 
-def _cf_image(prompt, dst):
-    url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+def _poll_image(prompt, dst, seed=None):
+    """मुफ़्त Pollinations.ai से AI फोटो (कोई key/साइन-अप नहीं चाहिए)। हर कॉल के बीच 45s+ का गैप ज़रूरी है।"""
+    import urllib.parse
+    seed = seed if seed is not None else random.randint(1, 999999)
+    url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt, safe="")
+           + f"?width=768&height=768&seed={seed}&nologo=true&safe=true&model=flux")
     for attempt in range(3):
         try:
-            r = requests.post(url, headers={"Authorization": f"Bearer {os.environ['CF_API_TOKEN']}"},
-                              json={"prompt": prompt, "steps": 6}, timeout=120)
-            if r.status_code == 200:
-                import base64
-                dst.write_bytes(base64.b64decode(r.json()["result"]["image"])); return True
-            print("cf image HTTP", r.status_code, r.text[:150])
-        except Exception as e: print("cf image error:", e)
-        time.sleep(6 * (attempt + 1))
+            r = requests.get(url, timeout=180)
+            if r.status_code == 200 and len(r.content) > 5000:
+                dst.write_bytes(r.content); return True
+            retry_after = int(r.headers.get("Retry-After", 20))
+            print("poll image HTTP", r.status_code, "retry-after", retry_after)
+            time.sleep(retry_after + 2)
+        except Exception as e:
+            print("poll image error:", e); time.sleep(20)
     return False
 
 
@@ -326,12 +330,14 @@ Return ONLY JSON: {{"scenes": [10 objects in story order, each: "narration": one
     assert len(sc) >= 5
     for i, x in enumerate(sc):
         img = WORK / f"img{i}.jpg"
-        if not _cf_image(x["image_prompt"] + ", photorealistic, ultra detailed, sharp focus", img): raise RuntimeError("image failed")
+        if not _poll_image(x["image_prompt"] + ", photorealistic, ultra detailed, sharp focus, vertical photo", img):
+            raise RuntimeError("image failed")
         x["_img"] = img; x["query"] = x["image_prompt"][:60]
+        if i < len(sc) - 1: time.sleep(46)  # pollinations: free tier needs 45s+ between requests
     data["scenes"] = sc
     for k in ("title", "description", "tags"): assert k in data
     assert sum(len(x["narration"].split()) for x in sc) >= 75, "script too short"
-    SOURCE["name"] = "AI-generated images (Cloudflare FLUX)"
+    SOURCE["name"] = "AI-generated images (Pollinations)"
     return data
 
 
@@ -496,11 +502,12 @@ def upload(video, meta):
 
 def main():
     hist = load_history()
-    try:
-        if not (os.getenv("CF_ACCOUNT_ID") and os.getenv("CF_API_TOKEN")): raise RuntimeError("no cloudflare keys")
-        meta = ai_images(hist)
-    except Exception as e0:
-        print("ai-images skipped:", e0); meta = None
+    meta = None
+    for _try in range(3):
+        try:
+            meta = ai_images(hist); break
+        except Exception as e0:
+            print("ai-images attempt failed:", e0)
     try:
         if meta: pass
         elif not os.getenv("PIXABAY_API_KEY"): raise RuntimeError("no pixabay")
