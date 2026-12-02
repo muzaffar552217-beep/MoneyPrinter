@@ -317,16 +317,16 @@ def _poll_image(prompt, dst, seed=None):
     seed = seed if seed is not None else random.randint(1, 999999)
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt, safe="")
            + f"?width=768&height=768&seed={seed}&nologo=true&safe=true&model=flux")
-    headers = {}
-    if os.getenv("POLLINATIONS_TOKEN"):
-        headers["Authorization"] = f"Bearer {os.environ['POLLINATIONS_TOKEN']}"
+    tok = os.getenv("POLLINATIONS_TOKEN")
+    headers = {"Authorization": f"Bearer {tok}"} if tok else {}
+    print(f"poll token: {'set len='+str(len(tok)) if tok else 'NOT SET'}")
     for attempt in range(3):
         try:
             r = requests.get(url, headers=headers, timeout=180)
             if r.status_code == 200 and len(r.content) > 5000:
                 dst.write_bytes(r.content); return True
             retry_after = int(r.headers.get("Retry-After", 20))
-            print("poll image HTTP", r.status_code, "retry-after", retry_after)
+            print("poll image HTTP", r.status_code, "retry-after", retry_after, "body:", r.text[:200])
             time.sleep(retry_after + 2)
         except Exception as e:
             print("poll image error:", e); time.sleep(20)
