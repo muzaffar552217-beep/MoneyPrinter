@@ -266,8 +266,17 @@ Return ONLY JSON: {{"hack": "one English sentence describing the hack", "queries
     chosen = []; fb = []
     for i, q in enumerate(queries):
         cands = []
-        try: cands = [c for c in _pixabay_cands(q, 8) if c["id"] not in {x["id"] for x in chosen if x}]
+        try: cands = [c for c in _pixabay_cands(q, 14) if c["id"] not in {x["id"] for x in chosen if x}]
         except Exception as e: print("pixabay failed:", e)
+        if len(cands) < 3:
+            # कम क्लिप मिलीं -> पहला शब्द लेकर ज़्यादा आम खोज से और विकल्प जोड़ो
+            broad = q.split()[0]
+            if broad.lower() != q.lower():
+                try:
+                    more = [c for c in _pixabay_cands(broad, 14)
+                            if c["id"] not in {x["id"] for x in cands} and c["id"] not in {x["id"] for x in chosen if x}]
+                    cands += more
+                except Exception as e: print("pixabay broad failed:", e)
         if not cands: chosen.append(None); fb.append(None); continue
         fb.append(cands[0])
         b = pick_best(f"Shot {i + 1} of a video about: {hack}", q, cands)
