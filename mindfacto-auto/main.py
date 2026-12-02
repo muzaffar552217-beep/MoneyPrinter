@@ -317,9 +317,12 @@ def _poll_image(prompt, dst, seed=None):
     seed = seed if seed is not None else random.randint(1, 999999)
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt, safe="")
            + f"?width=768&height=768&seed={seed}&nologo=true&safe=true&model=flux")
+    headers = {}
+    if os.getenv("POLLINATIONS_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['POLLINATIONS_TOKEN']}"
     for attempt in range(3):
         try:
-            r = requests.get(url, timeout=180)
+            r = requests.get(url, headers=headers, timeout=180)
             if r.status_code == 200 and len(r.content) > 5000:
                 dst.write_bytes(r.content); return True
             retry_after = int(r.headers.get("Retry-After", 20))
@@ -342,7 +345,8 @@ Return ONLY JSON: {{"scenes": [10 objects in story order, each: "narration": one
         if not _poll_image(x["image_prompt"] + ", photorealistic, ultra detailed, sharp focus, vertical photo", img):
             raise RuntimeError("image failed")
         x["_img"] = img; x["query"] = x["image_prompt"][:60]
-        if i < len(sc) - 1: time.sleep(46)  # pollinations: free tier needs 45s+ between requests
+        if i < len(sc) - 1 and not os.getenv("POLLINATIONS_TOKEN"):
+            time.sleep(46)  # बिना token: free tier को 45s+ का गैप चाहिए; token के साथ यह सीमा नहीं
     data["scenes"] = sc
     for k in ("title", "description", "tags"): assert k in data
     assert sum(len(x["narration"].split()) for x in sc) >= 75, "script too short"
