@@ -1,50 +1,95 @@
 {
- "title": "चुटकियों में लहसुन छीलने का जादुई लाइफ हैक!",
+ "title": "केला छीलने का सही तरीका देखकर चौंक जाएंगे",
  "voice_engine": "edge-tts (hi-IN-MadhurNeural)",
- "footage": "Pixabay",
+ "footage": "AI-generated images (Pollinations)",
  "scenes": [
   {
    "i": 0,
-   "dur": 1.83,
-   "narration": "लहसुन छीलना लगता है मुश्किल?",
-   "caption_en": "Finding garlic peeling hard?",
-   "query": "garlic cloves",
+   "dur": 2.52,
+   "narration": "आप केला छीलने का सही तरीका नहीं जानते!",
+   "caption_en": "You have been peeling bananas the wrong way!",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
    "alt": null,
    "alt2": null
   },
   {
    "i": 1,
-   "dur": 3.65,
-   "narration": "बस लहसुन की कलियों को गुनगुने पानी में कुछ मिनट के लिए भिगो दें!",
-   "caption_en": "Just soak garlic cloves in warm water for a few minutes!",
-   "query": "pouring water",
+   "dur": 2.83,
+   "narration": "हमेशा ऊपर डंडी से छीलकर हम गलती करते हैं।",
+   "caption_en": "We always make a mistake by peeling from the top stem.",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
    "alt": null,
    "alt2": null
   },
   {
    "i": 2,
-   "dur": 4.82,
-   "narration": "यह जादुई ट्रिक नमी को छिलके के अंदर सोख लेती है, जिससे बॉन्ड कमज़ोर होता है।",
-   "caption_en": "This magical trick traps moisture, weakening the peel's bond.",
-   "query": "bowl of water",
+   "dur": 3.22,
+   "narration": "इससे केला मसल जाता है और छिलका भी टूट जाता है।",
+   "caption_en": "This mashes the banana and breaks the peel.",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
    "alt": null,
    "alt2": null
   },
   {
    "i": 3,
-   "dur": 3.54,
-   "narration": "अब बिना किसी झंझट के छिलका पलक झपकते ही बाहर आ जाएगा!",
-   "caption_en": "Now the skin comes off effortlessly in a flash!",
-   "query": "peeling garlic",
+   "dur": 2.88,
+   "narration": "लेकिन बंदरों वाला सीक्रेट तरीका सब बदल देगा!",
+   "caption_en": "But the monkey-style secret trick will change everything!",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
    "alt": null,
    "alt2": null
   },
   {
    "i": 4,
-   "dur": 9.49,
-   "narration": "क्या आप यह जानते थे? कॉमेंट में हाँ या ना कहें! माइंडफैक्टो लाता है रोज़ एक नया लाइफ हैक, कल का हैक: दूध उबलने से रोकने की ट्रिक!",
-   "caption_en": "Did you know this? Comment YES or NO! Subscribe for daily hacks, tomorrow: stopping milk boiling over!",
-   "query": "clean garlic",
+   "dur": 3.15,
+   "narration": "बस केले को उल्टा पकड़िए और नीचे की टिप को दबाइए।",
+   "caption_en": "Just hold the banana upside down and pinch the bottom tip.",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 5,
+   "dur": 3.27,
+   "narration": "अब इसे आसानी से छील लीजिए बिना किसी परेशानी के!",
+   "caption_en": "Now peel it easily without any hassle!",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 6,
+   "dur": 2.94,
+   "narration": "बिना एक भी निशान के एकदम साफ केला मिलेगा।",
+   "caption_en": "You will get a completely clean banana without a single mark.",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 7,
+   "dur": 4.86,
+   "narration": "क्या आप यह आसान सीक्रेट पहले से जानते थे? कमेंट में हाँ या ना लिखें!",
+   "caption_en": "Did you know this easy secret before? Comment yes or no!",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 8,
+   "dur": 5.21,
+   "narration": "MindFacto को सब्सक्राइब करें, कल आएगा: नींबू से दोगुना जूस निकालने का तरीका!",
+   "caption_en": "Subscribe to MindFacto, tomorrow: a trick to get double juice from lemons!",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 9,
+   "dur": 3.12,
+   "narration": "रोज़ ऐसे कमाल के लाइफ हैक्स देखने के लिए जुड़े रहें!",
+   "caption_en": "Stay tuned to watch amazing life hacks like this every day!",
+   "query": "Realistic smartphone photo, natural light, sharp focus, wide",
    "alt": null,
    "alt2": null
   }
