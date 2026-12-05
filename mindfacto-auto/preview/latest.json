@@ -1,50 +1,59 @@
 {
- "title": "चम्मच से अदरक छीलने का सबसे आसान और बेस्ट तरीका",
+ "title": "चम्मच से अदरक छीलने का जादुई तरीका! 🤯",
  "voice_engine": "edge-tts (hi-IN-MadhurNeural)",
  "footage": "Pixabay",
  "scenes": [
   {
    "i": 0,
-   "dur": 3.25,
-   "narration": "अदरक छीलने का ऐसा जादुई तरीका जो कोई नहीं जानता!",
-   "caption_en": "The ultimate secret way to peel ginger easily!",
-   "query": "ginger root",
-   "alt": null,
-   "alt2": null
-  },
-  {
-   "i": 1,
-   "dur": 5.47,
-   "narration": "चाकू छोड़िए, बस एक साधारण चम्मच उठाइए और उसकी धार से अदरक को हल्के से खुरचिए।",
-   "caption_en": "Forget the knife, just use a spoon edge to gently scrape ginger.",
+   "dur": 1.38,
+   "narration": "चम्मच से अदरक छीलो!",
+   "caption_en": "Peel ginger with a spoon!",
    "query": "kitchen spoon",
    "alt": null,
    "alt2": null
   },
   {
+   "i": 1,
+   "dur": 2.95,
+   "narration": "अदरक की सख्त त्वचा छीलना अब बेहद आसान है।",
+   "caption_en": "Peeling tough ginger skin is now very easy.",
+   "query": "scraping ginger",
+   "alt": null,
+   "alt2": null
+  },
+  {
    "i": 2,
-   "dur": 6.49,
-   "narration": "चम्मच की घुमावदार धार अदरक के आकार पर बिल्कुल फिट बैठती है और छिलका बिना बर्बादी के तुरंत उतर जाता है!",
-   "caption_en": "The spoon edge fits the ginger curve, peeling instantly without waste!",
-   "query": "holding spoon",
+   "dur": 3.63,
+   "narration": "चार्टर्ड चाकू या पिलर नहीं, बल्कि एक साधारण चम्मच उठाएं।",
+   "caption_en": "Grab a simple spoon, not a knife or peeler.",
+   "query": "peeling ginger",
    "alt": null,
    "alt2": null
   },
   {
    "i": 3,
-   "dur": 4.72,
-   "narration": "इससे एक भी टुकड़ा बर्बाद नहीं होता और आपकी उंगलियां भी सुरक्षित रहती हैं!",
-   "caption_en": "Zero waste and your fingers stay completely safe!",
-   "query": "washing hands",
+   "dur": 2.55,
+   "narration": "चम्मच के किनारे से अदरक को हल्के से खुरचें।",
+   "caption_en": "Gently scrape the ginger with the spoon's edge.",
+   "query": "kitchen cutting board",
    "alt": null,
    "alt2": null
   },
   {
    "i": 4,
-   "dur": 10.16,
-   "narration": "क्या आप यह जानते थे? कमेंट में हाँ या ना लिखें! MindFacto हर दिन एक नया लाइफ हैक लाता है, कल देखिए: दूध उबलकर गिरने से रोकने की ट्रिक!",
-   "caption_en": "Did you know this? Comment Yes or No! Subscribe for daily hacks!",
-   "query": "clean vegetables",
+   "dur": 5.29,
+   "narration": "इसकी घुमावदार धार अदरक की गोलाई पर आसानी से फिसलती है और छिलका उतर जाता है।",
+   "caption_en": "Its curved edge slides easily on ginger curves, removing skin.",
+   "query": "clean ginger",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 5,
+   "dur": 9.45,
+   "narration": "क्या यह हैक पता था? हाँ या ना में कमेंट करें! MindFacto हर दिन एक नया लाइफ हैक लाता है, कल देखें: दूध उबालने से रोकने की ट्रिक!",
+   "caption_en": "Did you know this? Comment YES or NO! Subscribe to MindFacto.",
+   "query": "washing hands",
    "alt": null,
    "alt2": null
   }
