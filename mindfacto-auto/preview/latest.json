@@ -1,68 +1,86 @@
 {
- "title": "नींबू और नमक से चमकाएं गंदा किचन सिंक",
+ "title": "Lemon Salt Kitchen Sink Cleaning Hack",
  "voice_engine": "edge-tts (hi-IN-MadhurNeural)",
  "footage": "Pixabay",
  "scenes": [
   {
    "i": 0,
-   "dur": 1.74,
-   "narration": "किचन सिंक के दाग कैसे हटाएँ?",
-   "caption_en": "How to remove kitchen sink stains?",
-   "query": "lemon",
-   "alt": null,
-   "alt2": null
-  },
-  {
-   "i": 1,
-   "dur": 3.23,
-   "narration": "एक ताज़ा नींबू लें और उसे बिल्कुल बीच से काट लें!",
-   "caption_en": "Take a fresh lemon and cut it right in half!",
-   "query": "cutting lemon",
-   "alt": null,
-   "alt2": null
-  },
-  {
-   "i": 2,
-   "dur": 3.04,
-   "narration": "अब कटे हुए नींबू के ऊपर थोड़ा सा नमक छिड़क दें!",
-   "caption_en": "Now sprinkle some salt over the cut lemon!",
+   "dur": 2.36,
+   "narration": "गंदा किचन सिंक साफ करें आसानी से!",
+   "caption_en": "Clean dirty kitchen sink easily!",
    "query": "kitchen sink",
    "alt": null,
    "alt2": null
   },
   {
+   "i": 1,
+   "dur": 1.95,
+   "narration": "नींबू और नमक का जादू देखिए।",
+   "caption_en": "See magic of lemon and salt.",
+   "query": "lemon cut in half",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 2,
+   "dur": 2.19,
+   "narration": "नमक को सिंक पर छिड़क दें अच्छे से।",
+   "caption_en": "Sprinkle salt well on the sink.",
+   "query": "pouring salt",
+   "alt": null,
+   "alt2": null
+  },
+  {
    "i": 3,
-   "dur": 4.0,
-   "narration": "नमक और नींबू का यह मेल जिद्दी ग्रीस पर जादू की तरह काम करता है!",
-   "caption_en": "This salt and lemon mix works like magic on stubborn grease!",
-   "query": "salt",
+   "dur": 1.99,
+   "narration": "अब आधे नींबू को उस पर रगड़िए।",
+   "caption_en": "Now rub half a lemon on it.",
+   "query": "squeezing lemon",
    "alt": null,
    "alt2": null
   },
   {
    "i": 4,
-   "dur": 2.79,
-   "narration": "इस नमकीन नींबू को गंदे सिंक पर ज़ोर से रगड़ें।",
-   "caption_en": "Rub this salty lemon hard onto the dirty sink.",
-   "query": "sponge",
+   "dur": 2.91,
+   "narration": "नींबू का एसिड और नमक मिलकर गंदगी काटते हैं!",
+   "caption_en": "Lemon acid and salt remove grime together!",
+   "query": "sponge scrubbing",
    "alt": null,
    "alt2": null
   },
   {
    "i": 5,
-   "dur": 4.53,
-   "narration": "नींबू का एसिड और नमक मिलकर सारे दाग पलक झपकते ही गायब कर देते हैं!",
-   "caption_en": "Lemon acid and salt combine to instantly make all stains vanish!",
-   "query": "washing sink",
+   "dur": 2.56,
+   "narration": "सारे दाग और मैल झटपट गायब हो जाते हैं।",
+   "caption_en": "All stains and dirt disappear instantly.",
+   "query": "running water",
    "alt": null,
    "alt2": null
   },
   {
    "i": 6,
-   "dur": 11.82,
-   "narration": "क्या आप यह जानते थे? कमेंट में हाँ या ना लिखें! MindFacto लाता है रोज़ एक नया लाइफ हैक, कल का हैक: चावल को कीड़ों से कैसे बचाएं! अभी सब्सक्राइब करें!",
-   "caption_en": "Did you know this? Comment YES or NO! Subscribe for tomorrow's hack: protect rice from bugs!",
+   "dur": 2.16,
+   "narration": "फिर पानी से धोकर इसे चमका लीजिए!",
+   "caption_en": "Then wash with water and make it shine!",
+   "query": "washing sink",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 7,
+   "dur": 3.66,
+   "narration": "क्या आप यह जानते थे? YES या NO में कमेंट करें!",
+   "caption_en": "Did you know this? Comment YES or NO!",
    "query": "clean sink",
+   "alt": null,
+   "alt2": null
+  },
+  {
+   "i": 8,
+   "dur": 4.5,
+   "narration": "MindFacto को सब्सक्राइब करें, कल: मलाईदार दूध उबलने से रोकने की ट्रिक!",
+   "caption_en": "Subscribe to MindFacto, tomorrow: milk boiling trick!",
+   "query": "shiny metal",
    "alt": null,
    "alt2": null
   }
