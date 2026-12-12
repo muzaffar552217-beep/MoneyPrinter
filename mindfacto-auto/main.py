@@ -333,6 +333,35 @@ def _poll_image(prompt, dst, seed=None):
     return False
 
 
+def _gemini_image(prompt, dst):
+    """वही Gemini key (पहले से काम कर रही) से फोटो बनाओ -> कोई नया अकाउंट/साइन-अप नहीं चाहिए।"""
+    import base64
+    models = ["gemini-2.5-flash-image", "gemini-3-pro-image", "gemini-3.1-flash-image"]
+    for model in models:
+        for attempt in range(3):
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
+                                  json={"contents": [{"parts": [{"text": prompt}]}],
+                                        "generationConfig": {"responseModalities": ["IMAGE"]}}, timeout=120)
+            except requests.RequestException as e:
+                print(model, "image network error:", e); time.sleep(8); continue
+            if r.status_code == 200:
+                try:
+                    parts = r.json()["candidates"][0]["content"]["parts"]
+                    for p in parts:
+                        if "inlineData" in p:
+                            dst.write_bytes(base64.b64decode(p["inlineData"]["data"])); return True
+                    print(model, "no image part in response:", r.text[:200])
+                except Exception as e:
+                    print(model, "parse failed:", e, r.text[:200])
+                break  # 200 पर दोबारा इसी model को retry करने का कोई फ़ायदा नहीं
+            print(model, "image HTTP", r.status_code, r.text[:200])
+            if r.status_code in (429, 500, 503): time.sleep(12 * (attempt + 1)); continue
+            break
+    return False
+
+
 def ai_images(history):
     """AI हर सीन के लिए असली जैसी फोटो बनाता है -> दृश्य हमेशा बोले हुए से मेल खाता है।"""
     data = _gemini([{"text": f"""You write a viral Hindi YouTube Short for channel MindFacto. Pick ONE safe, useful, easy everyday life hack (topic area: {TOPIC}). ONLY use real, true, widely known and safe hacks; never invent facts or add ingredients that do nothing (no myths). Do NOT repeat: {history[-40:]}.
@@ -342,15 +371,13 @@ Return ONLY JSON: {{"scenes": [10 objects in story order, each: "narration": one
     assert len(sc) >= 5
     for i, x in enumerate(sc):
         img = WORK / f"img{i}.jpg"
-        if not _poll_image(x["image_prompt"] + ", photorealistic, ultra detailed, sharp focus, vertical photo", img):
+        if not _gemini_image(x["image_prompt"] + ", photorealistic, ultra detailed, sharp focus, vertical photo", img):
             raise RuntimeError("image failed")
         x["_img"] = img; x["query"] = x["image_prompt"][:60]
-        if i < len(sc) - 1 and not os.getenv("POLLINATIONS_TOKEN"):
-            time.sleep(46)  # बिना token: free tier को 45s+ का गैप चाहिए; token के साथ यह सीमा नहीं
     data["scenes"] = sc
     for k in ("title", "description", "tags"): assert k in data
     assert sum(len(x["narration"].split()) for x in sc) >= 75, "script too short"
-    SOURCE["name"] = "AI-generated images (Pollinations)"
+    SOURCE["name"] = "AI-generated images (Gemini)"
     return data
 
 
